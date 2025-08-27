@@ -1,0 +1,14 @@
+# Data, model checkpoints and logs are stored locally and should not be versioned
+data/
+models/
+logs/
+
+# Competition archives and large media files
+*.zip
+*.mp4
+
+# Kaggle API credentials
+kaggle.json
+
+# Jupyter artefacts
+.ipynb_checkpoints/
